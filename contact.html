@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Contact Us | Supa Stationaries</title>
+    <meta name="description" content="Contact Supa Stationaries for stationery products, office supplies and customer support.">
+    <meta name="keywords" content="stationery, office supplies, contact, Supa Stationaries, South Africa">
+    <meta name="author" content="Supa Stationaries">
+
+    <style>
+        /* General Styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #d3d3d3; /* Grey background */
+            color: black;
+        }
+
+        h1, p, a {
+            color: black;
+        }
+
+        /* Header */
+        header {
+            background-color: #b0b0b0;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Hamburger Button */
+        .menu-btn {
+            font-size: 28px;
+            cursor: pointer;
+            border: none;
+            background: none;
+            color: black;
+        }
+
+        /* Drawer Menu */
+        .drawer {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #808080;
+            overflow-x: hidden;
+            transition: 0.3s;
+            padding-top: 60px;
+        }
+
+        .drawer a {
+            display: block;
+            padding: 12px 20px;
+            text-decoration: none;
+            color: black;
+            font-size: 18px;
+        }
+
+        .drawer a:hover {
+            background-color: #999;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 30px;
+        }
+
+        /* Content */
+        .container {
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #b0b0b0;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* Mobile Responsiveness */
+        @media screen and (max-width: 768px) {
+            h1 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>Supa Stationaries</h2>
+        <button class="menu-btn" onclick="openDrawer()">☰</button>
+    </header>
+
+    <!-- Drawer Menu -->
+    <div id="myDrawer" class="drawer">
+        <a href="javascript:void(0)" class="close-btn" onclick="closeDrawer()">×</a>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Contact Us</h1>
+
+        <p>Email: supastationary@gmail.co.za</p>
+        <p>Cell: 010 777 4141</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 - SUPA STATIONARIES. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function openDrawer() {
+            document.getElementById("myDrawer").style.width = "250px";
+        }
+
+        function closeDrawer() {
+            document.getElementById("myDrawer").style.width = "0";
+        }
+    </script>
+
+</body>
+</html>

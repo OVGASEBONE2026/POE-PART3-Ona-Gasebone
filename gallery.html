@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | SupaStationaries</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: grey;
+            color: black;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Drawer Menu */
+        .menu-btn {
+            font-size: 30px;
+            cursor: pointer;
+            padding: 15px;
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            z-index: 1000;
+            color: black;
+        }
+
+        .drawer {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #666;
+            overflow-x: hidden;
+            transition: 0.3s;
+            padding-top: 60px;
+            z-index: 1001;
+        }
+
+        .drawer a {
+            padding: 15px 25px;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+            display: block;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            font-size: 35px;
+        }
+
+        /* Full Screen Gallery Image */
+        .gallery-container {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .gallery-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* fills screen without distortion */
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: grey;
+            color: black;
+        }
+
+        @media (max-width: 768px) {
+            .menu-btn {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Drawer Menu -->
+    <span class="menu-btn" onclick="openDrawer()">☰</span>
+
+    <div id="myDrawer" class="drawer">
+        <a href="javascript:void(0)" class="close-btn" onclick="closeDrawer()">&times;</a>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+    </div>
+
+    <!-- Full Screen Image -->
+    <div class="gallery-container">
+        <img src="Office-Stationary.jpg" alt="Office Stationery">
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - SUPASTATIONARIES. ALL RIGHTS RESERVED</p>
+    </footer>
+
+    <script>
+        function openDrawer() {
+            document.getElementById("myDrawer").style.width = "250px";
+        }
+
+        function closeDrawer() {
+            document.getElementById("myDrawer").style.width = "0";
+        }
+    </script>
+
+</body>
+</html>
